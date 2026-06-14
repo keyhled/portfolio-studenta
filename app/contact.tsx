@@ -9,7 +9,7 @@ import { colors, spacing, radius, cardShadow } from '../constants/theme';
 // Dane kontaktowe - wystarczy podmienic na wlasne.
 const contact = {
   email: 'ordonj472@gmail.com',
-  github: 'https://github.com/jakub-ordon',
+  github: 'https://github.com/keyhled',
   linkedin: 'https://www.linkedin.com/in/jakub-ordon',
   location: 'Krakow, Polska',
 };
