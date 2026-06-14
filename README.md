@@ -34,7 +34,7 @@ z czterech głównych widoków połączonych nawigacją (dolne zakładki + nawig
 
 ## Technologie
 
-- React Native 0.85 + Expo SDK 56
+- React Native 0.81 + Expo SDK 54
 - TypeScript
 - Expo Router (nawigacja oparta na strukturze plików)
 - Context API (globalny stan profilu i projektów)
